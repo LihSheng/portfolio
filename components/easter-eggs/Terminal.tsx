@@ -57,7 +57,7 @@ export function Terminal({ flags }: TerminalProps) {
       case 'skills':
         return [
           'React, TypeScript, Angular, Laravel, PostgreSQL, Python.',
-          'Also: Next.js, AWS, CI/CD, n8n, LLM tooling and AI agents for real teams.',
+          'Also: Next.js, AWS, Docker, GitHub Actions, Cypress, Jest, LLM tooling and AI agents for real teams.',
         ];
       case 'about':
         if (!flags.about) return ['about: not available right now.'];

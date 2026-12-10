@@ -9,14 +9,27 @@
       "startDate": "2025-07",
       "endDate": null,
       "current": true,
-      "description": "Build and enhance enterprise HR products while leading the design and implementation of WizHR, a multi-tenant HR analytics and business intelligence platform for companies operating across multiple countries.",
-      "achievements": [
-        "Maintain and enhance a Laravel and Angular HR platform covering workforce, roster, leave, reporting, reminders, and background jobs",
-        "Refactor legacy modules and resolve production issues to improve system reliability and maintainability",
-        "Appointed to design and build WizHR, a multi-tenant HR analytics and BI platform for multiple companies and countries",
-        "Design WizHR with Angular, Laravel, PostgreSQL, and reusable Apache ECharts components for configurable dashboards and HR data imports",
-        "Design tenant and data isolation with PostgreSQL Row-Level Security and fine-grained access control",
-        "Design AI-assisted analytics through a Python service that uses authorized Laravel APIs and preserves user access rules"
+      "description": "Build and maintain enterprise HR software across two products: the existing HerdHR platform and WizHR, a new multi-tenant HR and analytics product.",
+      "workstreams": [
+        {
+          "name": "HerdHR",
+          "description": "Existing Laravel and Angular HR platform for workforce, roster, leave and reporting.",
+          "achievements": [
+            "Maintain and enhance core HR modules, reports and background jobs",
+            "Refactor legacy modules and resolve production issues to improve system reliability and maintainability"
+          ]
+        },
+        {
+          "name": "WizHR",
+          "description": "New multi-tenant HR and analytics product with Row-Level Security and an AI Assistant.",
+          "achievements": [
+            "Built an AI-agent dev harness that routes Claude, OpenCode and Antigravity to the right rules, docs and checks for each change",
+            "Added tiered quality gates for AI-written code (static analysis, API contract and architecture checks), cutting dead code from 462 to 53 items",
+            "Created a gated-push workflow with automated QA review and fix loops before every PR",
+            "Enabled safe parallel agent work with per-ticket worktrees and isolated test databases",
+            "Shipped multi-tenant RLS access (52 tables), versioned payroll import and an AI Assistant, and cut security warnings from 101 to 1"
+          ]
+        }
       ],
       "technologies": ["Laravel", "Angular", "PostgreSQL", "Apache ECharts", "AWS Cognito", "Python", "Microservices"]
     },
@@ -60,7 +73,7 @@
   "education": [
     {
       "id": "software-engineering-degree",
-      "degree": "Bachelor's Degree - Software Engineering",
+      "degree": "Bachelor's Degree in Software Engineering",
       "institution": "Universiti Tun Hussein Onn Malaysia",
       "location": "Malaysia",
       "startDate": "2017-08",
