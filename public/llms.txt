@@ -1,6 +1,6 @@
 # Ng Lih Sheng
 
-Full stack software developer with 5+ years of experience building enterprise web applications, analytics platforms and agentic AI systems with React, TypeScript, Angular, Laravel, PostgreSQL, Python and cloud platforms.
+Full stack engineer with 5+ years building enterprise SaaS products, now focused on AI engineering. Built the AI-agent harness and automated quality gates behind daily development, and shipped multi-tenant HR and analytics features with Row-Level Security. Hands-on with LLM apps, agent workflows, RAG and Langfuse on Laravel, Angular, Python and PostgreSQL.
 
 ## Links
 
@@ -14,10 +14,11 @@ Full stack software developer with 5+ years of experience building enterprise we
 
 ## Projects
 
-- [GeminiAgent](https://lihsheng.dev/projects/gemini-agent): Agentic tuition-centre operations platform combining bounded Google ADK agents with deterministic business services (Python, Google ADK, React)
-- [Ops Room](https://lihsheng.dev/projects/ops-room): Control surface for coding agents with an automated PR review and repair loop (TypeScript, GitHub Apps)
-- [LinkUp](https://lihsheng.dev/projects/linkup): Maps Excel workbooks into a target JSON schema with AI-assisted column matching (Next.js, Prisma, PostgreSQL)
-- [Trip Planner](https://lihsheng.dev/projects/trip-planner): A collaborative, map-first workspace for planning a trip and running each travel day (React, Supabase)
+- [GeminiAgent](https://lihsheng.dev/projects/gemini-agent): Agentic tuition-centre operations platform with AI workflows, Google Workspace and Telegram integrations, and Langfuse tracing (Python, Google ADK, React, Firebase)
+- [Tollgate](https://lihsheng.dev/projects/tollgate): Versioned harness for AI coding agents with change-aware verification and risk-based QA review paths (Python, Bash, Node.js, Playwright)
+- [LinkUp](https://lihsheng.dev/projects/linkup): AI-assisted schema matching platform that maps Excel and CSV data to target JSON schemas (Next.js, Prisma, PostgreSQL, Langfuse)
+- [Ops Room](https://lihsheng.dev/projects/ops-room): Operations control surface to configure, launch, and monitor multiple OpenAB-backed agents (Node.js, GitHub webhooks, Docker)
+- [Trip Planner](https://lihsheng.dev/projects/trip-planner): A map-first, collaborative trip planner with drag-and-drop scheduling, Today Mode and an AI-assisted import flow (React, Supabase, PostgreSQL RLS)
 - [Finance Tracker](https://lihsheng.dev/projects/finance-tracker): Personal finance and portfolio tracking dashboard for budgeting, transactions, and investments (Next.js, PostgreSQL, Prisma)
 - [Context Hopper](https://lihsheng.dev/projects/context-hopper): VS Code extension that bundles files and notes into context for AI chats (TypeScript)
 - [AnyDraw](https://lihsheng.dev/projects/anydraw): Lucky draw tools for events and classrooms (Vue 3)

@@ -60,7 +60,7 @@ function getMarkdownForPath(pathname: string): string | null {
     case '/':
       return `# Ng Lih Sheng
 
-Full Stack Software Developer building enterprise web, analytics, LLM, and agentic AI systems with React, TypeScript, Angular, Laravel, PostgreSQL, Python, and cloud platforms.
+Full stack engineer with 5+ years building enterprise SaaS products, now focused on AI engineering, with React, TypeScript, Laravel, PostgreSQL and AWS.
 
 ## Agent Resources
 
@@ -79,13 +79,14 @@ Full Stack Software Developer building enterprise web, analytics, LLM, and agent
     case '/about':
       return `# About Ng Lih Sheng
 
-Full stack software developer with 5+ years of experience building enterprise web applications, analytics platforms and agentic AI systems.
+Full stack engineer with 5+ years building enterprise SaaS products, now focused on AI engineering.
 
 ## Focus Areas
 
-- React, TypeScript, Angular, Laravel, PostgreSQL, Python, and cloud platforms
-- AI agent workflows and automation
-- Enterprise web application delivery
+- React, TypeScript, Angular, Laravel, PostgreSQL, Python and AWS
+- AI agent workflows, LLM applications and RAG
+- Multi-tenant HR and analytics products with Row-Level Security
+- Enterprise SaaS delivery and test automation
 `;
     case '/projects':
       return `# Projects

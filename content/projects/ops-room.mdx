@@ -1,8 +1,8 @@
 ---
 title: "Ops Room"
-description: "Control surface for coding agents: webhook receiver, task poller, claim CLI, and GitHub automation with an automated PR review and repair loop."
-tags: ["AI agents", "Developer tool", "TypeScript"]
-techStack: ["TypeScript", "Node.js", "GitHub Apps", "Docker Compose", "systemd"]
+description: "Operations control surface to configure, launch, and monitor multiple OpenAB-backed agents."
+tags: ["AI agents", "Developer tool", "Operations"]
+techStack: ["Node.js", "OpenAB", "GitHub Webhooks", "Docker", "Cloudflare Tunnel", "systemd"]
 demoUrl: ""
 repoUrl: "https://github.com/LihSheng/ops-room"
 featured: true
@@ -11,14 +11,14 @@ date: "2026-09-17"
 
 ## The problem
 
-Running coding agents against real repositories means someone still has to route work to them, look at the pull requests they open, and act as a gate before a human reviewer gets involved. Ops Room automates that middle layer instead of doing it by hand for every issue and PR.
+Running coding agents against real repositories means someone still has to launch them, route work to them, and keep track of what each one is doing. Ops Room automates that middle layer instead of doing it by hand for every issue and pull request.
 
 ## What I built
 
-A webhook receiver, task poller and claim CLI that route commands from GitHub issues to coding agents. On top of that, an automated review step uses AI to review the PRs the agents open, then auto-fixes findings and loops through review cycles as a tollgate before a human reviews the change.
+A control surface to configure, launch and monitor multiple OpenAB-backed agents. GitHub webhook and polling flows route tasks, create workspaces and track state across issue and PR workflows.
 
-A dashboard shows agent status and task logs, running on Docker Compose and systemd, so the state of every agent and task is visible in one place.
+A read-only dashboard shows agent status, container health, GitHub polling, restart counts, logs and runtime paths, so the state of every agent and task is visible in one place.
 
 ## What it shows
 
-GitHub App integration and webhook-driven automation in TypeScript and Node.js, an AI review and repair loop built as an explicit tollgate rather than a replacement for human review, and an operations dashboard for monitoring long-running agent work.
+Webhook-driven automation in Node.js, container health and polling visibility for long-running agents, and a read-only operations dashboard for monitoring agent work.

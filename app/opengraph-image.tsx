@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Ng Lih Sheng - Full-stack software developer, Singapore';
+export const alt = 'Ng Lih Sheng - Full-stack engineer, Singapore';
 export const size = {
   width: 1200,
   height: 630,
@@ -26,7 +26,7 @@ export default async function Image() {
       >
         <div style={{ display: 'flex', fontSize: 76, fontWeight: 500 }}>Ng Lih Sheng</div>
         <div style={{ display: 'flex', fontSize: 34, color: '#504C43' }}>
-          Full-stack software developer, Singapore
+          Full-stack engineer, Singapore
         </div>
         <div style={{ display: 'flex', fontSize: 24, color: '#6E6A60' }}>lihsheng.dev</div>
       </div>

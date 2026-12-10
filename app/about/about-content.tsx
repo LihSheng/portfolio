@@ -21,10 +21,10 @@ function formatDateRange(startDate: string, endDate: string | null): string {
 // name-based routing of individual skills.
 const SKILL_GROUP_LABELS: Record<string, string> = {
   frontend: 'Frontend',
-  backend: 'Backend',
-  cloud: 'Cloud',
-  testing: 'Testing',
-  ai: 'AI and automation',
+  backend: 'Backend and data',
+  cloud: 'Cloud and DevOps',
+  testing: 'Testing and quality',
+  ai: 'AI and agents',
   tools: 'Tools',
 };
 
@@ -55,11 +55,9 @@ export default function AboutContent() {
             {publicProfile.bio}
           </p>
           <p className="m-0 text-lg leading-relaxed text-body-secondary">
-            I enjoy turning business processes into reliable software, whether that means shipping
-            product features, designing multi-tenant analytics platforms, or removing repetitive
-            operational work. Lately I have been building AI agents that use tools, work with
-            business data, and automate multi-step workflows &mdash; treating agents as software
-            systems: give them clear tools and context, then verify what they do.
+            I enjoy turning business processes into reliable software: shipping product features,
+            improving delivery, and removing repetitive operational work. Lately I have been treating
+            agents as software systems: give them clear tools and context, then verify what they do.
           </p>
         </div>
       </section>
@@ -88,6 +86,21 @@ export default function AboutContent() {
               <span className="pt-1 text-[15px] leading-relaxed text-body-secondary">
                 {work.description}
               </span>
+              {work.workstreams?.map((stream) => (
+                <div key={stream.name} className="flex flex-col gap-1.5 pt-3">
+                  <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted">
+                    {stream.name}
+                  </span>
+                  <span className="text-[15px] leading-relaxed text-muted">
+                    {stream.description}
+                  </span>
+                  <ul className="m-0 flex list-disc flex-col gap-1 pl-5 text-[15px] leading-relaxed text-body-secondary">
+                    {stream.achievements.map((achievement) => (
+                      <li key={achievement}>{achievement}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
           </div>
         ))}

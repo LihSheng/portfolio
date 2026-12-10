@@ -1,7 +1,7 @@
 {
-  "name": "Lih Sheng - Full Stack Developer",
+  "name": "Lih Sheng - Full Stack Engineer",
   "short_name": "LS Portfolio",
-  "description": "Full-stack developer specializing in modern web technologies. Building scalable applications with React, Next.js, and TypeScript.",
+  "description": "Full stack engineer building enterprise SaaS, LLM applications and agentic AI systems with React, TypeScript, Laravel, PostgreSQL and AWS.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

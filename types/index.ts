@@ -88,6 +88,12 @@ export interface SkillCategory {
 }
 
 // Experience data structures
+export interface Workstream {
+  name: string;
+  description: string;
+  achievements: string[];
+}
+
 export interface WorkExperience {
   id: string;
   title: string;
@@ -98,7 +104,8 @@ export interface WorkExperience {
   endDate: string | null; // YYYY-MM format or null if current
   current: boolean;
   description: string;
-  achievements: string[];
+  achievements?: string[];
+  workstreams?: Workstream[];
   technologies: string[];
 }
 

@@ -1,11 +1,6 @@
 {
   "frontend": [
     {
-      "name": "TypeScript",
-      "level": "advanced",
-      "yearsOfExperience": 3
-    },
-    {
       "name": "React.js",
       "level": "advanced",
       "yearsOfExperience": 5
@@ -16,14 +11,19 @@
       "yearsOfExperience": 2
     },
     {
-      "name": "Angular",
-      "level": "intermediate",
-      "yearsOfExperience": 1
+      "name": "TypeScript",
+      "level": "advanced",
+      "yearsOfExperience": 3
     },
     {
       "name": "JavaScript",
       "level": "advanced",
       "yearsOfExperience": 5
+    },
+    {
+      "name": "Angular",
+      "level": "intermediate",
+      "yearsOfExperience": 1
     },
     {
       "name": "Mantine",
@@ -73,29 +73,39 @@
       "yearsOfExperience": 1
     },
     {
+      "name": "Supabase",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
       "name": "Row-Level Security",
       "level": "intermediate",
       "yearsOfExperience": 1
     },
     {
-      "name": "Prisma",
-      "level": "intermediate",
-      "yearsOfExperience": 1
-    },
-    {
-      "name": "Supabase",
+      "name": "Multi-Tenant Architecture",
       "level": "intermediate",
       "yearsOfExperience": 1
     }
   ],
   "cloud": [
     {
-      "name": "AWS",
+      "name": "AWS EC2",
       "level": "intermediate",
       "yearsOfExperience": 2
     },
     {
-      "name": "GCP",
+      "name": "S3",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "Lambda",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "SQS",
       "level": "intermediate",
       "yearsOfExperience": 1
     },
@@ -110,22 +120,22 @@
       "yearsOfExperience": 2
     },
     {
-      "name": "CI/CD Pipelines",
+      "name": "CI/CD",
       "level": "intermediate",
       "yearsOfExperience": 2
     },
     {
-      "name": "systemd",
+      "name": "Supabase Edge Functions",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "Cloudflare",
       "level": "intermediate",
       "yearsOfExperience": 1
     }
   ],
   "testing": [
-    {
-      "name": "Playwright",
-      "level": "intermediate",
-      "yearsOfExperience": 1
-    },
     {
       "name": "Cypress",
       "level": "intermediate",
@@ -137,14 +147,34 @@
       "yearsOfExperience": 2
     },
     {
-      "name": "Vitest",
+      "name": "PHPUnit",
+      "level": "intermediate",
+      "yearsOfExperience": 2
+    },
+    {
+      "name": "Postman",
+      "level": "advanced",
+      "yearsOfExperience": 4
+    },
+    {
+      "name": "Code review",
       "level": "intermediate",
       "yearsOfExperience": 1
     },
     {
-      "name": "PHPUnit",
+      "name": "Test automation",
       "level": "intermediate",
-      "yearsOfExperience": 2
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "Debugging",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "Production support",
+      "level": "intermediate",
+      "yearsOfExperience": 1
     }
   ],
   "ai": [
@@ -159,7 +189,7 @@
       "yearsOfExperience": 1
     },
     {
-      "name": "Google ADK",
+      "name": "Agent Orchestration",
       "level": "intermediate",
       "yearsOfExperience": 1
     },
@@ -174,27 +204,22 @@
       "yearsOfExperience": 1
     },
     {
+      "name": "Prompt Engineering",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
+      "name": "Google ADK",
+      "level": "intermediate",
+      "yearsOfExperience": 1
+    },
+    {
       "name": "Langfuse",
       "level": "intermediate",
       "yearsOfExperience": 1
     },
     {
       "name": "Ollama / LM Studio",
-      "level": "intermediate",
-      "yearsOfExperience": 1
-    },
-    {
-      "name": "Prompt Engineering",
-      "level": "intermediate",
-      "yearsOfExperience": 1
-    },
-    {
-      "name": "Codex",
-      "level": "intermediate",
-      "yearsOfExperience": 1
-    },
-    {
-      "name": "n8n",
       "level": "intermediate",
       "yearsOfExperience": 1
     }
@@ -209,11 +234,6 @@
       "name": "GitHub",
       "level": "advanced",
       "yearsOfExperience": 5
-    },
-    {
-      "name": "Postman",
-      "level": "advanced",
-      "yearsOfExperience": 4
     }
   ]
 }

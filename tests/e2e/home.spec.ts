@@ -11,7 +11,7 @@ test.describe('Home Page', () => {
 
   test('displays the intro heading', async ({ page }) => {
     await expect(
-      page.getByRole('heading', { name: /Ng Lih Sheng.*full-stack software developer in Singapore/, level: 1 })
+      page.getByRole('heading', { name: /Ng Lih Sheng.*full-stack engineer in Singapore/, level: 1 })
     ).toBeVisible();
   });
 

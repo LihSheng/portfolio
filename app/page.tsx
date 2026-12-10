@@ -36,7 +36,7 @@ const atAGlance: Array<{ label: string; value: string }> = [
   },
   {
     label: 'Also',
-    value: 'Next.js, AWS, Jest, Cypress, CI/CD, n8n, LLM tooling and agents',
+    value: 'Next.js, AWS, Docker, GitHub Actions, Cypress, Jest, LLM tooling and agents',
   },
   {
     label: 'Education',
@@ -53,12 +53,12 @@ export default async function Home() {
     <div className="flex flex-col">
       <section className="flex flex-col gap-7 py-24 sm:py-16">
         <h1 data-hand-rest className="max-w-[640px] font-serif text-4xl leading-[1.1] tracking-[-0.01em] sm:text-[52px]">
-          {siteConfig.name}, full-stack software developer in Singapore.
+          {siteConfig.name}, full-stack engineer in Singapore.
         </h1>
         <p className="max-w-[600px] text-lg leading-relaxed text-body-secondary">
-          I build enterprise web, analytics and agentic AI systems with React, TypeScript, Angular,
-          Laravel, PostgreSQL and Python. Lately also LLMs, agents and low-friction automation for
-          real teams.
+          I build enterprise SaaS products with React, TypeScript, Angular, Laravel, PostgreSQL and
+          Python. Lately that has meant LLM applications and agent workflows, plus the harness and
+          quality gates I use for AI-written code.
         </p>
         <div className="flex flex-wrap gap-6 pt-1 text-[15px]">
           <Link href="/Ng-Lih-Sheng-Resume.pdf">CV (PDF)</Link>
@@ -99,9 +99,8 @@ export default async function Home() {
           </p>
           <p className="m-0">
             Over the past year that has meant teaching myself how AI agents actually work, then
-            building my own harness for them. Ops Room routes tasks to coding agents and puts a
-            tollgate in front of every pull request they open, with an automated review and repair
-            loop before a person looks at it. Alongside that I have been learning AI-native
+            building my own harness for them: Tollgate for the checks around AI-written code, Ops
+            Room for running several agents at once. Alongside that I have been learning AI-native
             development: treating the model as a component with clear boundaries, not something
             bolted on at the end.
           </p>
